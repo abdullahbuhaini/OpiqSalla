@@ -531,6 +531,18 @@
                     ],
                     "fields": [
                         {
+                            "id": "links.image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "Image",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
                             "type": "string",
                             "icon": "sicon-format-text-alt",
                             "label": "عنوان الرابط",
@@ -553,18 +565,6 @@
                             "placeholder": "أدخل عنوان للرابط هنا...",
                             "minLength": 2,
                             "maxLength": 80
-                        },
-                        {
-                            "id": "links.image",
-                            "type": "string",
-                            "format": "image",
-                            "label": "Image",
-                            "description": null,
-                            "labelHTML": null,
-                            "placeholder": "e.g. https://hostname.com/image.png",
-                            "icon": "sicon-image",
-                            "value": null,
-                            "required": false
                         },
                         {
                             "type": "items",
