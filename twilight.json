@@ -1,9 +1,9 @@
 {
     "name": {
         "ar": "رائد",
-        "en": "Theme Raed"
+        "en": "opiqtheme"
     },
-    "repository": "https://github.com/SallaApp/theme-raed",
+    "repository": "https://github.com/abdullahbuhaini/OpiqSalla",
     "author_email": "support@salla.sa",
     "features": [
         "mega-menu",
